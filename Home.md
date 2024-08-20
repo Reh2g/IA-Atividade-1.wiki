@@ -1,3 +1,1 @@
-# Relatório IA Atividade-1
 
-### Esse é o melhor Relatório do MUNDO!!! (talvez até do Brasil. (sepá de Salvador XD (BBMP)))
